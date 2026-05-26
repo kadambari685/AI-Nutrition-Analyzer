@@ -63,12 +63,16 @@ Unlike traditional OCR tools, NutriCoPilot acts as a **decision-support system**
 
 ---
 
-## ⚙️ Setup
+## Setup
 
-```bash
-git clone https://github.com/your-username/nutricopilot.git
-cd nutricopilot
-npm install
-npm run dev
+1. Create a .env file
+
 VITE_GEMINI_API_KEY=your_api_key_here
 
+2. Install dependencies
+
+npm install
+
+3. Run the project
+
+npm run dev
